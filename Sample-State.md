@@ -1,3 +1,4 @@
+```
 {
   entities: {
     pins: {
@@ -61,3 +62,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
