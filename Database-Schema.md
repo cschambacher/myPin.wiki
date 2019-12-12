@@ -56,6 +56,21 @@
 * index on board_id, unique: true
 * index on pin_id, unique: true
 
+## Follows
+
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| follower_id      | integer   | not null, indexed     |
+| followed_user_id | integer   | not null, indexed     |
+| created_at       | datetime  | not null              |
+| updated_at       | datetime  | not null              |
+
+* index on follower_id, unique: true
+* index on followed_user_id, unique: true
+
+BONUS:
+
 ## Notifications
 
 | column name | data type | details               |
