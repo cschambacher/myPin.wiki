@@ -30,12 +30,16 @@
       11: {
         id: 11,
         username: "ria85",
-        authoredPinIds: [1, 3],        
+        authoredPinIds: [1, 3],
+        authoredBoardsIds: [10],
+        followedUsersIds: [25],        
       },
       25: {
         id: 25,
         username: "party_planner",
         authoredPinIds: [2],
+        authoredBoardsIds: [11],
+        followedUsersIds: [11],   
       }
     },
     boards: {
