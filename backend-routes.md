@@ -28,6 +28,6 @@ PATCH /api/boards/:id - edit a board
 DELETE /api/boards/:id - remove a board
 
 ### user follows
-POST /api/users/:user_id/likes - like a user
-DELETE /api/users/:user_id/likes - unlike a user
+POST /api/users/:user_id/follow - follow a user
+DELETE /api/users/:user_id/follow - unfollow a user
 
