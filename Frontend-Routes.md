@@ -10,22 +10,41 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-* Splash
+* * 
+
 * /login
-* SessionForm
+* * SessionForm
+
 * /signup
 * SessionForm
+
 * /feed
-* ChirpIndex
-* ChirpIndexItem
+* * PinIndex
+* * * PinIndexItem
+
 * /users/:userId
-* ProfileComponent
-* ChirpIndex
-* ChirpIndexItem
-* /chirps/new
-* ChirpForm
-* /chirps/:chirpId
-* ChirpShow
-* /chirps/:chirpId/edit
-* ChirpForm
+* * ProfileComponent
+* * BoardIndex
+* * * BoardIndexItem
+* /users/:userId/:boardId
+* * * * BoardPinsIndex
+* * * * * BoardPinsIndexItem
+
+* /pins/new
+* * PinForm
+
+* /pin/:pinId
+* * pinShow
+
+* /pins/:pinId/edit
+* PinForm
+
+* /boards/new
+* * BoardForm
+
+* /board/:boardId
+* * boardShow
+
+* /boards/:boardId/edit
+* BoardForm
 ```
