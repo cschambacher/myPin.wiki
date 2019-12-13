@@ -26,7 +26,7 @@ The following routes, defined in App, will render components between NavBar and 
 * * ProfileComponent
 * * BoardIndex
 * * * BoardIndexItem
-* /users/:userId/:boardId
+* /users/:userId/boards/:boardId
 * * * * BoardPinsIndex
 * * * * * BoardPinsIndexItem
 
@@ -47,4 +47,10 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /boards/:boardId/edit
 * BoardForm
+
+* /users/:userId/following
+* * followedUsersIndex
+
+* /users/:userId/followers
+* * followersIndex
 ```
