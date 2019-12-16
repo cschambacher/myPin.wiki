@@ -35,7 +35,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
-| visibility  | boolean   | in [true, false]      |
+| private     | boolean   | in [true, false]      |
 | author_id   | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
