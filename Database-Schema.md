@@ -23,7 +23,7 @@
 | url         | string    | not null              |
 | title       | string    | not null, indexed     |
 | description | datetime  | not null              |
-| author_id   | datetime  | not null              |
+| author_id   | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
