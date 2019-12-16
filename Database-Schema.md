@@ -22,7 +22,7 @@
 | id          | integer   | not null, primary key |
 | url         | string    | not null              |
 | title       | string    | not null, indexed     |
-| description | datetime  | not null              |
+| description | string    | not null              |
 | author_id   | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
